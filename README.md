@@ -1,13 +1,5 @@
  <div align="center">
-
-# NITHIN MANDAJI
-
-### Aspiring Software Engineer
-
-Building software. Exploring AI. Solving problems through code.
-
-[GitHub](https://github.com/NithinMandaji) &nbsp; · &nbsp; [LeetCode](https://leetcode.com/u/Nithin1316/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/nithinmanadaji1316)
-
+  <img src="./assets/hero.svg" width="100%" alt="Nithin Mandaji - Aspiring Software Engineer"/>
 </div>
 
 ---
