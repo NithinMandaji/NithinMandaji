@@ -119,3 +119,7 @@ Currently practising problem-solving through LeetCode.
 ---
 
 *Learning consistently. Building practically. Improving every day.*
+## 👀 Profile Views
+
+![Profile Views](https://komarev.com/ghpvc/?username=NithinMandaji&color=blue&style=flat)
+
