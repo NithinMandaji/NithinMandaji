@@ -1,124 +1,157 @@
+ <div align="center">
 
-<div align="center">
-
-# Nithin Mandaji
+# NITHIN MANDAJI
 
 ### Aspiring Software Engineer
 
-Building software · Exploring AI/ML · Solving problems with code
+Building software. Exploring AI. Solving problems through code.
 
-[GitHub](https://github.com/NithinMandaji) · [LeetCode](https://leetcode.com/u/Nithin1316/) · [LinkedIn](https://www.linkedin.com/in/nithinmanadaji1316)
+[GitHub](https://github.com/NithinMandaji) &nbsp; · &nbsp; [LeetCode](https://leetcode.com/u/Nithin1316/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/nithinmanadaji1316)
 
 </div>
 
+---
+
+## 01 / ABOUT
+
+I'm a second-year B.Tech Computer Science student at **VNR VJIET, Hyderabad**, interested in software engineering, artificial intelligence and problem-solving.
+
+- Developing programming and software development skills.
+- Exploring Machine Learning and AI engineering.
+- Practising Data Structures and Algorithms through LeetCode.
+- Building practical applications and learning through real-world projects.
+
+**Current goal:** Become a skilled software engineer capable of building reliable and impactful applications.
 
 ---
 
-## 🛠️ Technical Skills
+## 02 / TECHNOLOGIES
 
 **Programming Languages**
 
-- Python
-- Java
-- C++ (learning DSA)
-- SQL
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,cpp,mysql" />
+</p>
 
 **Data Science & Machine Learning**
 
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
-- Machine Learning fundamentals
-- Data Analysis and Data Cleaning
+<p>
+<img src="https://skillicons.dev/icons?i=python" />
+</p>
+
+NumPy · Pandas · Matplotlib · Seaborn · Machine Learning fundamentals · Data Analysis
+
+**Frontend Development**
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind" />
+</p>
+
+**Tools & Platforms**
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,supabase" />
+</p>
+
+Google Colab · Power BI
 
 **Core Computer Science**
 
-- Data Structures and Algorithms
-- Object-Oriented Programming
-- DBMS
-- Operating Systems
-- Computer Networks
-
-**Tools & Technologies**
-
-- Git and GitHub
-- VS Code
-- Google Colab
-- Power BI
-- Docker
-- Supabase
+Data Structures & Algorithms · OOP · DBMS · Operating Systems · Computer Networks
 
 ---
 
-## 🚀 Projects
+## 03 / FEATURED PROJECT
 
-### 1. AgnoVis AI — Smart Agriculture Platform
+### AgnoVis AI — Smart Agriculture Platform
 
 An AI-powered agricultural platform focused on crop disease and pest detection and farmer assistance.
 
-- Contributed to the frontend development.
-- Worked with React to develop user interfaces.
-- Worked on dashboards and crop detection workflows.
+**My contribution**
+
+- Contributed to frontend development.
+- Developed user interfaces using React.
+- Worked on dashboards and crop-related workflows.
 - Integrated frontend components with backend APIs.
 
-**Technologies:** React, JavaScript, CSS, API Integration
+**Technology:** React · JavaScript · CSS · API Integration
 
-[Frontend Repository](https://github.com/NithinMandaji/agnovis-frontend)
-
- 
-
-## 💻 Data Structures & Algorithms
-
-Currently practising problem-solving through LeetCode.
-
-- Working through a 100 Days of LeetCode challenge.
-- Learning and implementing DSA patterns.
-- Practising arrays, strings, hashing, two pointers, sliding windows, stacks, queues, linked lists and more.
-- Focusing on problem-solving approaches and time and space complexity.
-
-[![LeetCode Repository]([LeetCode](https://leetcode.com/u/Nithin1316))
+[View Frontend Repository](https://github.com/NithinMandaji/agnovis-frontend)
 
 ---
 
-## 📚 Current Learning Focus
+## 04 / PROBLEM SOLVING
 
-- Machine Learning and its mathematical foundations
-- Supervised and Unsupervised Learning
-- Model Evaluation and Optimization
-- Deep Learning
-- AI Engineering and Model Deployment
-- Advanced Data Structures and Algorithms
-- Software Engineering fundamentals
+### LeetCode — Consistent Practice
 
----
+Using Java to develop problem-solving skills and strengthen my understanding of Data Structures and Algorithms.
 
-## 🏆 Achievements
+**Areas of practice**
 
-- Diploma CGPA: **9.77**
-- TS ECET BRANCH RANK :**104**
-- Participating in Smart India Hackathon 2026 project development.
+- Arrays and Strings
+- Hashing
+- Two Pointers
+- Sliding Window
+- Stacks and Queues
+- Linked Lists
+- Searching and Sorting
+- Other algorithmic patterns
 
----
+Solutions are automatically synchronized to GitHub through LeetHub Neo.
 
-## 📊 GitHub Statistics
-
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=NithinMandaji&theme=github-dark&hide_border=true)
-
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NithinMandaji&layout=compact&theme=github_dark&hide_border=true)
+[LeetCode Profile](https://leetcode.com/u/Nithin1316/) &nbsp; · &nbsp; [100 Days of LeetCode Repository](https://github.com/NithinMandaji/100-days-leetcode-challenge)
 
 ---
 
-## 📫 Connect With Me
+## 05 / CURRENT LEARNING
 
-- 💼 **LinkedIn:** [Nithin Mandaji](https://www.linkedin.com/in/nithinmanadaji1316)
-- 💻 **GitHub:** [NithinMandaji](https://github.com/NithinMandaji)
-- 🧩 **LeetCode:** [Nithin1316](https://leetcode.com/u/Nithin1316/)
+| Area | Focus |
+|---|---|
+| Machine Learning | Foundations and algorithms |
+| Mathematics | Linear Algebra, Probability and Statistics |
+| Deep Learning | Neural networks and fundamentals |
+| AI Engineering | Model integration and deployment |
+| DSA | Problem-solving and algorithmic patterns |
+| Software Engineering | Writing maintainable and reliable code |
 
-*Learning consistently. Building practically. Improving every day.*
-## 👀 Profile Views
+---
 
-![Profile Views](https://komarev.com/ghpvc/?username=NithinMandaji&color=blue&style=flat)
+## 06 / ACHIEVEMENTS
 
+| Achievement | Result |
+|---|---:|
+| Diploma CGPA | **9.77** |
+| TS ECET Branch Rank | **104** |
+| Smart India Hackathon 2026 | Project participation |
+
+---
+
+## 07 / GITHUB ANALYTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=NithinMandaji&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=NithinMandaji&hide_border=true&theme=transparent" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NithinMandaji&layout=compact&hide_border=true&theme=transparent" />
+
+</div>
+
+---
+
+## 08 / CONNECT
+
+<div align="center">
+
+[LinkedIn](https://www.linkedin.com/in/nithinmanadaji1316/) &nbsp; · &nbsp; [GitHub](https://github.com/NithinMandaji) &nbsp; · &nbsp; [LeetCode](https://leetcode.com/u/Nithin1316/)
+
+<br/>
+
+<sub>Learning consistently. Building practically. Improving continuously.</sub>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=NithinMandaji&style=flat&color=808080&label=PROFILE+VIEWS" />
+
+</div>
