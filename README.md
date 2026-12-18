@@ -111,12 +111,11 @@ Currently practising problem-solving through LeetCode.
 
 ---
 
-## 🤝 Connect With Me
+## 📫 Connect With Me
 
-- GitHub: [NithinMandaji](https://github.com/NithinMandaji)
-- LeetCode: [My LeetCode Profile](https://leetcode.com/)
-
----
+- 💼 **LinkedIn:** [Nithin Mandaji](https://www.linkedin.com/in/nithinmanadaji1316)
+- 💻 **GitHub:** [NithinMandaji](https://github.com/NithinMandaji)
+- 🧩 **LeetCode:** [Nithin1316](https://leetcode.com/u/Nithin1316/)
 
 *Learning consistently. Building practically. Improving every day.*
 ## 👀 Profile Views
