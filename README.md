@@ -1,16 +1,16 @@
-# Hi, I'm Nithin Mandaji 👋
 
-### Aspiring AI Engineer | B.Tech Student | Problem Solver
+<div align="center">
 
-I'm a Computer Science undergraduate interested in Artificial Intelligence, Machine Learning and Software Engineering.
+# Nithin Mandaji
 
-I enjoy solving algorithmic problems, exploring data, building practical applications and continuously improving my technical skills.
+### Aspiring Software Engineer
 
-- 🎓 Pursuing B.Tech in Computer Science at VNR VJIET, Hyderabad.
-- 💻 Interested in AI Engineering, Machine Learning and Software Development.
-- 🧠 Practising Data Structures and Algorithms through LeetCode.
-- 🚀 Exploring AI/ML, backend integration and real-world applications.
-- 🌱 Continuously learning, building and documenting my progress.
+Building software · Exploring AI/ML · Solving problems with code
+
+[GitHub](https://github.com/NithinMandaji) · [LeetCode](https://leetcode.com/u/Nithin1316/) · [LinkedIn](https://www.linkedin.com/in/nithinmanadaji1316)
+
+</div>
+
 
 ---
 
