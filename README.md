@@ -103,7 +103,9 @@ Currently practising problem-solving through LeetCode.
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NithinMandaji&show_icons=true&theme=github_dark&hide_border=true)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=NithinMandaji&theme=github-dark&hide_border=true)
+
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NithinMandaji&layout=compact&theme=github_dark&hide_border=true)
 
