@@ -77,7 +77,7 @@ Currently practising problem-solving through LeetCode.
 - Practising arrays, strings, hashing, two pointers, sliding windows, stacks, queues, linked lists and more.
 - Focusing on problem-solving approaches and time and space complexity.
 
-[![LeetCode Repository](https://img.shields.io/badge/LeetCode-100%20Days%20Challenge-orange?style=for-the-badge&logo=leetcode)](https://github.com/NithinMandaji/100-days-leetcode-challenge)
+[![LeetCode Repository]([LeetCode](https://leetcode.com/u/Nithin1316))
 
 ---
 
