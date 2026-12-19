@@ -1,19 +1,41 @@
+
 <div align="center">
 
-  <img src="assets/hero.svg" width="100%" alt="Nithin Mandaji Portfolio"/>
+  <!-- MAIN PORTFOLIO DESIGN -->
+  <img
+    src="assets/hero.svg"
+    width="100%"
+    alt="Nithin Mandaji Portfolio"
+  />
 
-  <br/><br/>
+  <br/>
 
-  <a href="https://github.com/NithinMandaji">
-    <img src="https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/nithinmanadaji1316/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-  &nbsp;
-  <a href="https://leetcode.com/u/Nithin1316/">
-    <img src="https://img.shields.io/badge/LeetCode-View%20Profile-FFA116?style=for-the-badge&logo=leetcode" />
-  </a>
+  <!-- CONNECT -->
+  <p>
+    <a href="https://github.com/NithinMandaji">GITHUB</a>
+    &nbsp; · &nbsp;
+    <a href="https://www.linkedin.com/in/nithinmanadaji1316/">LINKEDIN</a>
+    &nbsp; · &nbsp;
+    <a href="https://leetcode.com/u/Nithin1316/">LEETCODE</a>
+  </p>
+
+  <!-- PROJECTS -->
+  <p>
+    <b>PROJECTS</b>
+  </p>
+
+  <p>
+    <a href="https://github.com/NithinMandaji/agnovis-frontend">
+      AgnoVis AI — Source Code
+    </a>
+    &nbsp; · &nbsp;
+    <a href="https://ai.studio/apps/e8fe2203-5752-4a79-abd4-c5284e1eb16e">
+      AgnoVis AI — Live Demo
+    </a>
+    &nbsp; · &nbsp;
+    <a href="https://github.com/NithinMandaji/100-days-leetcode-challenge">
+      100 Days of LeetCode
+    </a>
+  </p>
 
 </div>
