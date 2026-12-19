@@ -1,182 +1,275 @@
-
-<svg xmlns="http://www.w3.org/2000/svg"
-     width="1200" height="1950"
-     viewBox="0 0 1200 1950">
-
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1920" viewBox="0 0 1200 1920" xmlns:c2pa="http://c2pa.org/manifest">
 <defs>
-  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#070B18"/>
-    <stop offset="55%" stop-color="#101A35"/>
-    <stop offset="100%" stop-color="#080D1D"/>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#FAF8F1"/>
+    <stop offset="1" stop-color="#EDF1F2"/>
   </linearGradient>
-  <linearGradient id="accent">
-    <stop offset="0%" stop-color="#38BDF8"/>
-    <stop offset="100%" stop-color="#818CF8"/>
+  <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#DDF0E9"/>
+    <stop offset=".55" stop-color="#DCE8F8"/>
+    <stop offset="1" stop-color="#F8E7C9"/>
   </linearGradient>
-  <radialGradient id="glow">
-    <stop offset="0%" stop-color="#2563EB" stop-opacity=".32"/>
-    <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
-  </radialGradient>
-  <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
-    <path d="M42 0H0V42" fill="none" stroke="#94A3B8" stroke-opacity=".08"/>
+  <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#DDF1E4"/><stop offset="1" stop-color="#B9DFCD"/>
+  </linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="8"/>
+    <feOffset dy="5"/>
+    <feComponentTransfer><feFuncA type="linear" slope=".10"/></feComponentTransfer>
+    <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.2" fill="#78958A" opacity=".16"/>
   </pattern>
   <style>
-    .heading{font:bold 27px Arial,sans-serif;fill:#60A5FA;letter-spacing:1px}
-    .sub{font:bold 21px Arial,sans-serif;fill:#7DD3FC}
-    .body{font:18px Arial,sans-serif;fill:#CBD5E1}
-    .small{font:15px Arial,sans-serif;fill:#94A3B8}
-    .white{fill:#F8FAFC;font-family:Arial,sans-serif}
-    .card{fill:#101B35;fill-opacity:.85;stroke:#334E80;stroke-width:1.2}
+    text{font-family:Arial,Helvetica,sans-serif}
+    .eyebrow{font-size:17px;font-weight:700;letter-spacing:3px}
+    .heading{font-size:28px;font-weight:700}
+    .blk{fill:#1E1E1E}
+    .wht{fill:#FFFFFF;stroke:#1E1E1E;stroke-width:3;stroke-linejoin:round}
+    .limb{fill:none;stroke:#1E1E1E;stroke-width:20;stroke-linecap:round}
   </style>
+
+  <!-- HEAD (origin = head centre). Wide, slightly squashed, like the sticker pandas -->
+  <g id="head">
+    <circle cx="-34" cy="-50" r="14" class="blk"/>
+    <circle cx="34" cy="-50" r="14" class="blk"/>
+    <path d="M-46 -20 C-48 -48 -26 -54 0 -54 C26 -54 48 -48 46 -20 C46 8 26 24 0 24 C-26 24 -46 8 -46 -20Z" class="wht"/>
+    <path d="M-30 -36 C-34 -20 -28 -6 -18 -4 C-8 -2 -6 -18 -10 -30 C-14 -40 -24 -42 -30 -36Z" class="blk"/>
+    <path d="M30 -36 C34 -20 28 -6 18 -4 C8 -2 6 -18 10 -30 C14 -40 24 -42 30 -36Z" class="blk"/>
+    <circle cx="-17" cy="-24" r="4" fill="#FFFFFF"/>
+    <circle cx="17" cy="-24" r="4" fill="#FFFFFF"/>
+    <ellipse cx="0" cy="2" rx="7" ry="5" class="blk"/>
+    <path d="M-6 9 Q0 14 6 9" fill="none" stroke="#1E1E1E" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="-30" cy="6" r="6" fill="#F4A9A0" opacity=".85"/>
+    <circle cx="30" cy="6" r="6" fill="#F4A9A0" opacity=".85"/>
+  </g>
+
+  <!-- HEAD with closed happy eyes -->
+  <g id="headHappy">
+    <circle cx="-34" cy="-50" r="14" class="blk"/>
+    <circle cx="34" cy="-50" r="14" class="blk"/>
+    <path d="M-46 -20 C-48 -48 -26 -54 0 -54 C26 -54 48 -48 46 -20 C46 8 26 24 0 24 C-26 24 -46 8 -46 -20Z" class="wht"/>
+    <path d="M-30 -36 C-34 -20 -28 -6 -18 -4 C-8 -2 -6 -18 -10 -30 C-14 -40 -24 -42 -30 -36Z" class="blk"/>
+    <path d="M30 -36 C34 -20 28 -6 18 -4 C8 -2 6 -18 10 -30 C14 -40 24 -42 30 -36Z" class="blk"/>
+    <path d="M-22 -22 Q-17 -30 -12 -22" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M12 -22 Q17 -30 22 -22" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round"/>
+    <ellipse cx="0" cy="2" rx="7" ry="5" class="blk"/>
+    <path d="M-7 10 Q0 17 7 10" fill="none" stroke="#1E1E1E" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="-30" cy="6" r="6" fill="#F4A9A0" opacity=".85"/>
+    <circle cx="30" cy="6" r="6" fill="#F4A9A0" opacity=".85"/>
+  </g>
+
+  <!-- SITTING panda, relaxed, arms down, feet forward -->
+  <g id="pandaSit">
+    <ellipse cx="-30" cy="100" rx="17" ry="11" class="blk"/>
+    <ellipse cx="30" cy="100" rx="17" ry="11" class="blk"/>
+    <path d="M-40 30 C-54 58 -48 96 0 98 C48 96 54 58 40 30 C22 18 -22 18 -40 30Z" class="wht"/>
+    <path d="M-34 36 C-52 56 -46 82 -34 92" class="limb"/>
+    <path d="M34 36 C52 56 46 82 34 92" class="limb"/>
+    <use href="#head" transform="translate(0 -6)"/>
+  </g>
+
+  <!-- EATING bamboo, one paw raised holding a stick -->
+  <g id="pandaEat">
+    <rect x="46" y="-62" width="11" height="120" rx="5" fill="#DDEFC4" stroke="#6E9A4E" stroke-width="2.5" transform="rotate(12 51 -2)"/>
+    <path d="M47 -36H58M46 10H57" stroke="#6E9A4E" stroke-width="2.5"/>
+    <ellipse cx="-30" cy="100" rx="17" ry="11" class="blk"/>
+    <ellipse cx="30" cy="100" rx="17" ry="11" class="blk"/>
+    <path d="M-40 30 C-54 58 -48 96 0 98 C48 96 54 58 40 30 C22 18 -22 18 -40 30Z" class="wht"/>
+    <path d="M-34 36 C-52 56 -46 82 -34 92" class="limb"/>
+    <path d="M36 40 C56 28 56 4 40 -18" class="limb"/>
+    <use href="#head" transform="translate(-4 -6) rotate(-6)"/>
+  </g>
+
+  <!-- LYING on side, sleeping, black back patch like the reference -->
+  <g id="pandaLie">
+    <ellipse cx="34" cy="36" rx="18" ry="11" class="blk"/>
+    <path d="M-40 -4 C-30 -34 30 -34 50 4 C60 26 40 46 0 46 C-30 46 -46 26 -40 -4Z" class="wht"/>
+    <path d="M-24 -20 C-6 -34 22 -28 30 -10 C34 4 24 14 10 12 C-4 10 -18 4 -24 -20Z" class="blk"/>
+    <path d="M-38 8 C-50 12 -54 34 -36 40 C-22 44 -18 16 -38 8Z" class="blk" opacity="0"/>
+    <g transform="translate(-58 -4)">
+      <ellipse cx="0" cy="0" rx="30" ry="26" class="wht"/>
+      <circle cx="-20" cy="-22" r="10" class="blk"/>
+      <circle cx="8" cy="-26" r="10" class="blk"/>
+      <ellipse cx="-12" cy="4" rx="11" ry="8" class="blk"/>
+      <path d="M-16 4 Q-12 7 -8 4" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+      <ellipse cx="-22" cy="12" rx="4" ry="3" class="blk"/>
+      <circle cx="10" cy="10" r="5" fill="#F4A9A0" opacity=".85"/>
+    </g>
+    <text x="-98" y="-58" font-size="22" font-weight="700" fill="#5878B4">z</text>
+    <text x="-80" y="-76" font-size="16" font-weight="700" fill="#5878B4">z</text>
+  </g>
+
+  <!-- WAVING, one arm up -->
+  <g id="pandaWave">
+    <ellipse cx="-30" cy="100" rx="17" ry="11" class="blk"/>
+    <ellipse cx="30" cy="100" rx="17" ry="11" class="blk"/>
+    <path d="M-40 30 C-54 58 -48 96 0 98 C48 96 54 58 40 30 C22 18 -22 18 -40 30Z" class="wht"/>
+    <path d="M-34 36 C-52 56 -46 82 -34 92" class="limb"/>
+    <path d="M36 40 C60 26 62 -6 50 -30" class="limb"/>
+    <use href="#headHappy" transform="translate(0 -6)"/>
+  </g>
+
+  <!-- PEEKING over an edge, paws on top -->
+  <g id="pandaPeek">
+    <rect x="-70" y="10" width="140" height="80" rx="6" fill="#FFFFFF" stroke="#1E1E1E" stroke-width="3" opacity="0"/>
+    <path d="M-44 14 C-60 -6 -56 -30 -40 -34" class="limb" stroke-width="18"/>
+    <path d="M44 14 C60 -6 56 -30 40 -34" class="limb" stroke-width="18"/>
+    <use href="#head" transform="translate(0 -6)"/>
+  </g>
+
+  <!-- PLAYING with a ball -->
+  <g id="pandaPlay">
+    <circle cx="66" cy="78" r="15" fill="#F2B66D" stroke="#B67A36" stroke-width="2.5"/>
+    <path d="M58 72 Q66 78 74 84" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+    <ellipse cx="-30" cy="100" rx="17" ry="11" class="blk"/>
+    <ellipse cx="30" cy="100" rx="17" ry="11" class="blk"/>
+    <path d="M-40 30 C-54 58 -48 96 0 98 C48 96 54 58 40 30 C22 18 -22 18 -40 30Z" class="wht"/>
+    <path d="M-34 36 C-52 56 -46 82 -34 92" class="limb"/>
+    <path d="M36 48 C54 56 60 66 60 72" class="limb"/>
+    <use href="#headHappy" transform="translate(0 -6)"/>
+  </g>
+
+  <!-- Sparkle and heart -->
+  <g id="sparkle">
+    <path d="M0 -12L3 -3L12 0L3 3L0 12L-3 3L-12 0L-3 -3Z" fill="#E9A64F"/>
+  </g>
+  <g id="heart">
+    <path d="M0 6C-10-2-8-10 0-5C8-10 10-2 0 6Z" fill="#F4A9A0"/>
+  </g>
 </defs>
 
 <!-- BACKGROUND -->
-<rect width="1200" height="1950" rx="22" fill="url(#background)"/>
-<rect width="1200" height="1950" rx="22" fill="url(#grid)"/>
-<circle cx="1000" cy="180" r="350" fill="url(#glow)"/>
-<circle cx="100" cy="1100" r="300" fill="url(#glow)"/>
-<circle cx="1050" cy="1600" r="320" fill="url(#glow)"/>
+<rect width="1200" height="1920" fill="url(#bg)"/>
+<rect width="1200" height="1920" fill="url(#dots)"/>
+<circle cx="1100" cy="100" r="170" fill="#DCE8F8" opacity=".3"/>
+<circle cx="50" cy="800" r="140" fill="#D8EDE0" opacity=".32"/>
+<circle cx="1130" cy="1400" r="180" fill="#E5D9F7" opacity=".3"/>
+<circle cx="100" cy="1800" r="130" fill="#F9E6B6" opacity=".25"/>
 
 <!-- HERO -->
-<g>
-  <circle cx="1000" cy="175" r="175" fill="url(#glow)"/>
-  <g fill="none" stroke="#38BDF8" stroke-opacity=".35">
-    <circle cx="1000" cy="175" r="135"/>
-    <circle cx="1000" cy="175" r="95"/>
-    <circle cx="1000" cy="175" r="55"/>
-  </g>
-  <g fill="#38BDF8">
-    <circle cx="1000" cy="40" r="5"/>
-    <circle cx="1135" cy="175" r="5"/>
-    <circle cx="865" cy="175" r="5"/>
-    <circle cx="1000" cy="310" r="5"/>
-  </g>
+<rect x="55" y="55" width="1090" height="405" rx="34" fill="url(#hero)" stroke="#FFFFFF" stroke-width="3" filter="url(#shadow)"/>
+<rect x="95" y="100" width="250" height="39" rx="19" fill="#FFFFFF" opacity=".75"/>
+<text x="220" y="125" fill="#47677A" font-size="15" font-weight="700" letter-spacing="2" text-anchor="middle">HELLO, WORLD! ✦</text>
+<text x="95" y="225" fill="#29364B" font-size="65" font-weight="800">Nithin Mandaji</text>
+<text x="98" y="278" fill="#47677A" font-size="26" font-weight="700">Aspiring Software Engineer</text>
+<text x="98" y="330" fill="#596779" font-size="20">Building software · Exploring AI/ML</text>
+<text x="98" y="363" fill="#596779" font-size="20">Solving problems with code.</text>
+<text x="95" y="425" fill="#47677A" font-size="14" letter-spacing="3">ENGINEERING · LEARNING · BUILDING</text>
 
-  <text x="75" y="80" fill="#7DD3FC" font-size="15"
-        letter-spacing="5" font-family="Arial">
-    ENGINEERING · TECHNOLOGY · INNOVATION
-  </text>
-  <text x="72" y="165" class="white" font-size="57" font-weight="bold">
-    NITHIN MANDAJI
-  </text>
-  <rect x="75" y="190" width="105" height="5" rx="3" fill="url(#accent)">
-    <animate attributeName="width" values="45;130;45"
-             dur="4s" repeatCount="indefinite"/>
-  </rect>
-  <text x="75" y="240" fill="#E2E8F0" font-size="27" font-family="Arial">
-    Aspiring Software Engineer
-  </text>
-  <text x="75" y="278" class="small" letter-spacing="3">
-    BUILDING THE FUTURE, ONE PROJECT AT A TIME.
-  </text>
-  <text x="75" y="365" fill="#7DD3FC" font-size="16"
-        font-family="Arial" letter-spacing="2">
-    ENGINEERING · LEARNING · BUILDING
-  </text>
+<!-- Hero panda eating bamboo, sitting on books -->
+<g transform="translate(950 230) scale(0.85)">
+  <rect x="-62" y="92" width="124" height="20" rx="6" fill="#E9A64F"/>
+  <rect x="-50" y="70" width="100" height="20" rx="6" fill="#72C6B1"/>
+  <rect x="-36" y="49" width="72" height="20" rx="6" fill="#769DE0"/>
+  <use href="#pandaEat" transform="translate(0 -26)"/>
+  <use href="#heart" transform="translate(-80 -80) scale(1.4)"/>
+</g>
+<text x="1060" y="170" fill="#47677A" font-size="11" font-weight="700" letter-spacing="1.5">LITTLE BUILDER</text>
+<path d="M1035 178L1000 205" stroke="#47677A" stroke-width="1.5" opacity=".5"/>
+
+<!-- ABOUT -->
+<text x="75" y="545" fill="#35A98C" class="eyebrow">01 / A LITTLE ABOUT ME</text>
+<rect x="75" y="570" width="1050" height="205" rx="26" fill="#FFFFFF" stroke="#E2EAE5" stroke-width="2" filter="url(#shadow)"/>
+<rect x="75" y="570" width="9" height="205" rx="4" fill="url(#mint)"/>
+<text x="110" y="625" fill="#29364B" font-size="25" font-weight="700">Curious mind. Creative builder. Lifelong learner.</text>
+<text x="110" y="675" fill="#596779" font-size="19">I'm a B.Tech student passionate about software development,</text>
+<text x="110" y="710" fill="#596779" font-size="19">artificial intelligence, and turning ideas into practical solutions.</text>
+<text x="110" y="745" fill="#596779" font-size="19">Always learning, experimenting, and building something better.</text>
+
+<!-- Panda peeking over the About box -->
+<g transform="translate(1060 580) scale(0.45)">
+  <use href="#pandaPeek"/>
+</g>
+<use href="#sparkle" transform="translate(1010 560) scale(1.2)"/>
+<use href="#sparkle" transform="translate(1120 548) scale(0.8)"/>
+
+<!-- FOCUS -->
+<text x="75" y="855" fill="#35A98C" class="eyebrow">02 / WHAT I'M EXPLORING</text>
+<g filter="url(#shadow)">
+  <rect x="75" y="885" width="500" height="145" rx="25" fill="#E5F2E8" stroke="#C5E0CD" stroke-width="2"/>
+  <rect x="600" y="885" width="525" height="145" rx="25" fill="#E5EFFB" stroke="#C9DDF3" stroke-width="2"/>
+</g>
+<circle cx="125" cy="945" r="25" fill="#B9DFCD"/>
+<text x="125" y="953" fill="#456C59" font-size="21" font-weight="700" text-anchor="middle">AI</text>
+<text x="165" y="940" fill="#638F75" font-size="23" font-weight="700">AI &amp; Machine Learning</text>
+<text x="110" y="990" fill="#596779" font-size="17">Learning models and intelligent systems.</text>
+<circle cx="650" cy="945" r="25" fill="#BDD7F1"/>
+<text x="650" y="953" fill="#496A91" font-size="22" font-weight="700" text-anchor="middle">&lt;/&gt;</text>
+<text x="690" y="940" fill="#6586AD" font-size="23" font-weight="700">Software Development</text>
+<text x="635" y="990" fill="#596779" font-size="17">Building projects and solving problems.</text>
+
+<!-- Panda playing with ball on the Focus card -->
+<g transform="translate(1040 1000) scale(0.4)">
+  <use href="#pandaPlay"/>
 </g>
 
-<!-- ABOUT ME -->
-<g transform="translate(0 445)">
-  <text x="75" y="0" class="heading">01 / ABOUT ME</text>
-  <text x="75" y="48" class="sub">Curious mind. Builder's mindset.</text>
-  <text x="75" y="91" class="body">I'm Nithin Mandaji, a second-year B.Tech</text>
-  <text x="75" y="120" class="body">student at VNR VJIET, Hyderabad.</text>
-  <text x="75" y="159" class="body">I enjoy understanding technology, building</text>
-  <text x="75" y="188" class="body">software and exploring Artificial Intelligence.</text>
-  <text x="75" y="227" class="small">Focused on learning through real projects and problem solving.</text>
-
-  <rect x="760" y="-25" width="365" height="230" rx="18" class="card"/>
-  <text x="800" y="30" class="small">ACADEMIC HIGHLIGHTS</text>
-  <text x="800" y="100" class="white" font-size="48" font-weight="bold">9.77</text>
-  <text x="800" y="132" class="small">Diploma CGPA</text>
-  <path d="M950 50V160" stroke="#334E80"/>
-  <text x="980" y="100" class="white" font-size="48" font-weight="bold">104</text>
-  <text x="980" y="132" class="small">TS ECET Rank</text>
-  <text x="800" y="180" fill="#7DD3FC" font-size="14">
-    Computer Science and Engineering
-  </text>
+<!-- SKILLS -->
+<text x="75" y="1110" fill="#6B83CE" class="eyebrow">03 / MY TOOLBOX</text>
+<text x="75" y="1150" fill="#29364B" class="heading">Things I work with</text>
+<g filter="url(#shadow)">
+  <rect x="75" y="1180" width="330" height="170" rx="24" fill="#F0E9FB" stroke="#DED1F2" stroke-width="2"/>
+  <rect x="435" y="1180" width="330" height="170" rx="24" fill="#E6F2E9" stroke="#CBE4D2" stroke-width="2"/>
+  <rect x="795" y="1180" width="330" height="170" rx="24" fill="#FFF0E4" stroke="#F2D9C5" stroke-width="2"/>
 </g>
+<circle cx="115" cy="1225" r="17" fill="#CDBEF0"/>
+<text x="145" y="1233" fill="#6D5B92" font-size="21" font-weight="700">Programming</text>
+<text x="105" y="1285" fill="#596779" font-size="18">Python</text>
+<text x="105" y="1320" fill="#596779" font-size="18">Java · C++</text>
 
-<path d="M75 710H1125" stroke="#334E80"/>
+<circle cx="475" cy="1225" r="17" fill="#B9DFCD"/>
+<text x="505" y="1233" fill="#4E8062" font-size="21" font-weight="700">Data &amp; AI</text>
+<text x="465" y="1285" fill="#596779" font-size="18">NumPy · Pandas</text>
+<text x="465" y="1320" fill="#596779" font-size="18">Matplotlib · Seaborn</text>
 
-<!-- CURRENT FOCUS -->
-<g transform="translate(0 770)">
-  <text x="75" y="0" class="heading">02 / WHAT I'M WORKING ON</text>
-  <text x="75" y="35" class="small">Areas I'm learning, exploring and improving.</text>
+<circle cx="835" cy="1225" r="17" fill="#F3D4B8"/>
+<text x="865" y="1233" fill="#A8754D" font-size="21" font-weight="700">Tools &amp; Tech</text>
+<text x="825" y="1285" fill="#596779" font-size="18">Git · GitHub · VS Code</text>
+<text x="825" y="1320" fill="#596779" font-size="18">Google Colab · Power BI</text>
 
-  <rect x="75" y="65" width="245" height="190" rx="16" class="card"/>
-  <text x="100" y="110" fill="#A78BFA" font-size="30">✦</text>
-  <text x="100" y="148" class="white" font-size="20" font-weight="bold">Artificial Intelligence</text>
-  <text x="100" y="184" class="small">Machine learning foundations</text>
-  <text x="100" y="207" class="small">and intelligent applications.</text>
-
-  <rect x="345" y="65" width="245" height="190" rx="16" class="card"/>
-  <text x="370" y="110" fill="#A78BFA" font-size="30">&lt;/&gt;</text>
-  <text x="370" y="148" class="white" font-size="20" font-weight="bold">Problem Solving</text>
-  <text x="370" y="184" class="small">Practising algorithms and</text>
-  <text x="370" y="207" class="small">efficient coding techniques.</text>
-
-  <rect x="615" y="65" width="245" height="190" rx="16" class="card"/>
-  <text x="640" y="110" fill="#A78BFA" font-size="30">◈</text>
-  <text x="640" y="148" class="white" font-size="20" font-weight="bold">Software Development</text>
-  <text x="640" y="184" class="small">Building useful applications</text>
-  <text x="640" y="207" class="small">and maintainable software.</text>
-
-  <rect x="885" y="65" width="240" height="190" rx="16" class="card"/>
-  <text x="910" y="110" fill="#A78BFA" font-size="30">✧</text>
-  <text x="910" y="148" class="white" font-size="20" font-weight="bold">Continuous Learning</text>
-  <text x="910" y="184" class="small">Growing through projects,</text>
-  <text x="910" y="207" class="small">experiments and research.</text>
+<!-- Waving panda on the Programming card -->
+<g transform="translate(330 1200) scale(0.36)">
+  <use href="#pandaWave"/>
 </g>
+<use href="#sparkle" transform="translate(268 1175) scale(0.9)"/>
 
-<path d="M75 1070H1125" stroke="#334E80"/>
-
-<!-- TECHNICAL SKILLS -->
-<g transform="translate(0 1120)">
-  <text x="75" y="0" class="heading">03 / TECHNICAL SKILLS</text>
-  <text x="75" y="35" class="small">Technologies and tools I work with.</text>
-
-  <rect x="75" y="65" width="500" height="125" rx="15" class="card"/>
-  <text x="105" y="105" class="sub">Programming Languages</text>
-  <text x="105" y="150" class="body">Python · Java · C++ · SQL</text>
-
-  <rect x="625" y="65" width="500" height="125" rx="15" class="card"/>
-  <text x="655" y="105" class="sub">Web Development</text>
-  <text x="655" y="150" class="body">React · JavaScript · HTML · CSS</text>
-
-  <rect x="75" y="215" width="500" height="125" rx="15" class="card"/>
-  <text x="105" y="255" class="sub">Data Science &amp; AI</text>
-  <text x="105" y="300" class="body">NumPy · Pandas · Matplotlib · ML</text>
-
-  <rect x="625" y="215" width="500" height="125" rx="15" class="card"/>
-  <text x="655" y="255" class="sub">Tools &amp; Platforms</text>
-  <text x="655" y="300" class="body">Git · GitHub · Docker · Google Colab</text>
+<!-- Eating panda on the Tools card -->
+<g transform="translate(1040 1300) scale(0.36)">
+  <use href="#pandaEat"/>
 </g>
-
-<path d="M75 1500H1125" stroke="#334E80"/>
 
 <!-- EDUCATION -->
-<g transform="translate(0 1550)">
-  <text x="75" y="0" class="heading">04 / EDUCATION &amp; ACHIEVEMENTS</text>
+<text x="75" y="1435" fill="#5878B4" class="eyebrow">04 / THE LEARNING JOURNEY</text>
+<text x="75" y="1475" fill="#29364B" class="heading">Education &amp; Highlights</text>
+<g filter="url(#shadow)">
+  <rect x="75" y="1505" width="1050" height="135" rx="24" fill="#E8F0FB" stroke="#CFDFF2" stroke-width="2"/>
+  <rect x="75" y="1660" width="1050" height="135" rx="24" fill="#E5F2E8" stroke="#CBE4D2" stroke-width="2"/>
+</g>
+<circle cx="125" cy="1570" r="25" fill="#BDD7F1"/>
+<text x="125" y="1579" fill="#496A91" font-size="22" font-weight="700" text-anchor="middle">✦</text>
+<text x="175" y="1555" fill="#5878B4" font-size="23" font-weight="700">B.Tech · VNR VJIET</text>
+<text x="175" y="1595" fill="#596779" font-size="18">Computer Science / Data Science · Expected 2029</text>
+<circle cx="125" cy="1725" r="25" fill="#B9DFCD"/>
+<text x="125" y="1733" fill="#456C59" font-size="22" font-weight="700" text-anchor="middle">★</text>
+<text x="175" y="1710" fill="#4E8062" font-size="23" font-weight="700">Diploma · Computer Science</text>
+<text x="175" y="1750" fill="#596779" font-size="18">Government Polytechnic, Nizamabad</text>
+<text x="175" y="1780" fill="#4E8062" font-size="17" font-weight="700">CGPA 9.77 · TS ECET Integrated Rank 217</text>
 
-  <rect x="75" y="35" width="500" height="145" rx="15" class="card"/>
-  <text x="110" y="85" class="white" font-size="36" font-weight="bold">9.77 / 10</text>
-  <text x="110" y="120" class="small">Diploma CGPA · Computer Science</text>
-  <text x="110" y="150" class="small">Government Polytechnic, Nizamabad</text>
-
-  <rect x="625" y="35" width="500" height="145" rx="15" class="card"/>
-  <text x="660" y="85" class="white" font-size="36" font-weight="bold">104</text>
-  <text x="660" y="120" class="small">TS ECET Branch Rank</text>
-  <text x="660" y="150" class="small">Computer Science &amp; Engineering</text>
-
-  <text x="75" y="230" class="sub">Current Education</text>
-  <text x="75" y="267" class="body">B.Tech — VNR VJIET, Hyderabad</text>
-  <text x="75" y="297" class="small">Expected graduation: 2029</text>
+<!-- Sleeping panda on the Education card -->
+<g transform="translate(960 1600) scale(0.4)">
+  <use href="#pandaLie"/>
 </g>
 
-<text x="600" y="1900" text-anchor="middle"
-      fill="#A5B4FC" font-size="16" letter-spacing="3">
-  DESIGNED WITH PURPOSE · BUILT WITH CURIOSITY
-</text>
+<!-- FOOTER -->
+<path d="M75 1830H1125" stroke="#D5DED9" stroke-width="2"/>
 
-</svg>
+<!-- Sitting panda in the footer -->
+<g transform="translate(170 1850) scale(0.3)">
+  <use href="#pandaSit"/>
+</g>
+<use href="#heart" transform="translate(120 1800) scale(1.6)"/>
+
+<text x="600" y="1875" fill="#47677A" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="2">MADE WITH CURIOSITY &amp; A LITTLE JOY</text>
+<text x="600" y="1905" fill="#9992A5" font-size="13" text-anchor="middle">KEEP LEARNING · KEEP BUILDING · KEEP GROWING</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToyMjUwMzI0MS1jYWM1LTQwYzYtYjM5Ni0wZGY0ODMwYTFlMGMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaNDWtZuW1OqWwT4XKF3RUT0AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo3YWQwZjkzYi1jMTg0LTRhMDEtODNhYS04ZTE4ODVjNzg4N2FscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo9eZx5hLPvnvb6wItI0G5xQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgghTY0d3V/uRvpEjg+KoE38Il/fQQqBbBu42SFxcBxbqmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaM+J/sE0tRSSRI3G4kFc16gAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIO8+gd/J2k4lsfRGtEQvxv52w39Zj4dh/Wg9ke7FjE3eZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTtWZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjIyNTAzMjQxLWNhYzUtNDBjNi1iMzk2LTBkZjQ4MzBhMWUwYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjlkNzY5MTI0LTAxYWMtNDA3My1iNWQ1LWMwNGI5NTNlNWE5ZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCFNjR3dX+5G+kSOD4qgTfwiX99BCoFsG7jZIXFwHFuqaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggqye/1AQ71nRT4ZZGrvb3xppOoOEiR4uMDazPnl9M9+miY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggQS3kw78sMNrY41v/PO8f4S9yo4eTWQyrG+EMp62cdP90Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQP8JZ7ssVrEyJqnb3FIwOQTybf8qZmH2JDg2wUseVV4brWzhzpwREzTsTox0FvOv8Td647+aDBBtnquAYIQyjiY=</c2pa:manifest></metadata></svg>
