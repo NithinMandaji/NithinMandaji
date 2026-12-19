@@ -1,7 +1,7 @@
 
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="1200" height="2700"
-     viewBox="0 0 1200 2700">
+     width="1200" height="1950"
+     viewBox="0 0 1200 1950">
 
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
@@ -9,75 +9,42 @@
     <stop offset="55%" stop-color="#101A35"/>
     <stop offset="100%" stop-color="#080D1D"/>
   </linearGradient>
-
   <linearGradient id="accent">
     <stop offset="0%" stop-color="#38BDF8"/>
     <stop offset="100%" stop-color="#818CF8"/>
   </linearGradient>
-
-  <linearGradient id="purple">
-    <stop offset="0%" stop-color="#7C3AED"/>
-    <stop offset="100%" stop-color="#38BDF8"/>
-  </linearGradient>
-
   <radialGradient id="glow">
     <stop offset="0%" stop-color="#2563EB" stop-opacity=".32"/>
     <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
   </radialGradient>
-
   <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
     <path d="M42 0H0V42" fill="none" stroke="#94A3B8" stroke-opacity=".08"/>
   </pattern>
-
   <style>
-    .heading {
-      font: bold 27px Arial,sans-serif;
-      fill: #60A5FA;
-      letter-spacing: 1px;
-    }
-    .sub {
-      font: bold 21px Arial,sans-serif;
-      fill: #7DD3FC;
-    }
-    .body {
-      font: 18px Arial,sans-serif;
-      fill: #CBD5E1;
-    }
-    .small {
-      font: 15px Arial,sans-serif;
-      fill: #94A3B8;
-    }
-    .white {
-      fill: #F8FAFC;
-      font-family: Arial,sans-serif;
-    }
-    .card {
-      fill: #101B35;
-      fill-opacity: .85;
-      stroke: #334E80;
-      stroke-width: 1.2;
-    }
+    .heading{font:bold 27px Arial,sans-serif;fill:#60A5FA;letter-spacing:1px}
+    .sub{font:bold 21px Arial,sans-serif;fill:#7DD3FC}
+    .body{font:18px Arial,sans-serif;fill:#CBD5E1}
+    .small{font:15px Arial,sans-serif;fill:#94A3B8}
+    .white{fill:#F8FAFC;font-family:Arial,sans-serif}
+    .card{fill:#101B35;fill-opacity:.85;stroke:#334E80;stroke-width:1.2}
   </style>
 </defs>
 
 <!-- BACKGROUND -->
-<rect width="1200" height="2700" rx="22" fill="url(#background)"/>
-<rect width="1200" height="2700" rx="22" fill="url(#grid)"/>
-
+<rect width="1200" height="1950" rx="22" fill="url(#background)"/>
+<rect width="1200" height="1950" rx="22" fill="url(#grid)"/>
 <circle cx="1000" cy="180" r="350" fill="url(#glow)"/>
-<circle cx="100" cy="1200" r="300" fill="url(#glow)"/>
-<circle cx="1050" cy="1900" r="320" fill="url(#glow)"/>
+<circle cx="100" cy="1100" r="300" fill="url(#glow)"/>
+<circle cx="1050" cy="1600" r="320" fill="url(#glow)"/>
 
 <!-- HERO -->
 <g>
   <circle cx="1000" cy="175" r="175" fill="url(#glow)"/>
-
   <g fill="none" stroke="#38BDF8" stroke-opacity=".35">
     <circle cx="1000" cy="175" r="135"/>
     <circle cx="1000" cy="175" r="95"/>
     <circle cx="1000" cy="175" r="55"/>
   </g>
-
   <g fill="#38BDF8">
     <circle cx="1000" cy="40" r="5"/>
     <circle cx="1135" cy="175" r="5"/>
@@ -89,31 +56,22 @@
         letter-spacing="5" font-family="Arial">
     ENGINEERING · TECHNOLOGY · INNOVATION
   </text>
-
-  <text x="72" y="165" class="white"
-        font-size="57" font-weight="bold">
+  <text x="72" y="165" class="white" font-size="57" font-weight="bold">
     NITHIN MANDAJI
   </text>
-
-  <rect x="75" y="190" width="105" height="5"
-        rx="3" fill="url(#accent)">
-    <animate attributeName="width"
-             values="45;130;45"
+  <rect x="75" y="190" width="105" height="5" rx="3" fill="url(#accent)">
+    <animate attributeName="width" values="45;130;45"
              dur="4s" repeatCount="indefinite"/>
   </rect>
-
-  <text x="75" y="240" fill="#E2E8F0"
-        font-size="27" font-family="Arial">
+  <text x="75" y="240" fill="#E2E8F0" font-size="27" font-family="Arial">
     Aspiring Software Engineer
   </text>
-
   <text x="75" y="278" class="small" letter-spacing="3">
     BUILDING THE FUTURE, ONE PROJECT AT A TIME.
   </text>
-
-  <text x="75" y="365" fill="#7DD3FC"
-        font-size="16" font-family="Arial" letter-spacing="2">
-    EXPLORE MY PROFILES &amp; PROJECTS BELOW ↓
+  <text x="75" y="365" fill="#7DD3FC" font-size="16"
+        font-family="Arial" letter-spacing="2">
+    ENGINEERING · LEARNING · BUILDING
   </text>
 </g>
 
@@ -121,28 +79,19 @@
 <g transform="translate(0 445)">
   <text x="75" y="0" class="heading">01 / ABOUT ME</text>
   <text x="75" y="48" class="sub">Curious mind. Builder's mindset.</text>
-
   <text x="75" y="91" class="body">I'm Nithin Mandaji, a second-year B.Tech</text>
   <text x="75" y="120" class="body">student at VNR VJIET, Hyderabad.</text>
   <text x="75" y="159" class="body">I enjoy understanding technology, building</text>
   <text x="75" y="188" class="body">software and exploring Artificial Intelligence.</text>
   <text x="75" y="227" class="small">Focused on learning through real projects and problem solving.</text>
 
-  <rect x="760" y="-25" width="365" height="230"
-        rx="18" class="card"/>
-
+  <rect x="760" y="-25" width="365" height="230" rx="18" class="card"/>
   <text x="800" y="30" class="small">ACADEMIC HIGHLIGHTS</text>
-
-  <text x="800" y="100" class="white"
-        font-size="48" font-weight="bold">9.77</text>
+  <text x="800" y="100" class="white" font-size="48" font-weight="bold">9.77</text>
   <text x="800" y="132" class="small">Diploma CGPA</text>
-
   <path d="M950 50V160" stroke="#334E80"/>
-
-  <text x="980" y="100" class="white"
-        font-size="48" font-weight="bold">104</text>
+  <text x="980" y="100" class="white" font-size="48" font-weight="bold">104</text>
   <text x="980" y="132" class="small">TS ECET Rank</text>
-
   <text x="800" y="180" fill="#7DD3FC" font-size="14">
     Computer Science and Engineering
   </text>
@@ -153,9 +102,7 @@
 <!-- CURRENT FOCUS -->
 <g transform="translate(0 770)">
   <text x="75" y="0" class="heading">02 / WHAT I'M WORKING ON</text>
-  <text x="75" y="35" class="small">
-    Areas I'm learning, exploring and improving.
-  </text>
+  <text x="75" y="35" class="small">Areas I'm learning, exploring and improving.</text>
 
   <rect x="75" y="65" width="245" height="190" rx="16" class="card"/>
   <text x="100" y="110" fill="#A78BFA" font-size="30">✦</text>
@@ -184,170 +131,52 @@
 
 <path d="M75 1070H1125" stroke="#334E80"/>
 
-<!-- PROJECT -->
-<g transform="translate(0 1130)">
-  <text x="75" y="0" class="heading">03 / SELECTED PROJECT</text>
-  <text x="75" y="36" class="small">
-    Turning ideas into working software.
-  </text>
+<!-- TECHNICAL SKILLS -->
+<g transform="translate(0 1120)">
+  <text x="75" y="0" class="heading">03 / TECHNICAL SKILLS</text>
+  <text x="75" y="35" class="small">Technologies and tools I work with.</text>
 
-  <rect x="75" y="65" width="1050" height="255"
-        rx="20" class="card"/>
+  <rect x="75" y="65" width="500" height="125" rx="15" class="card"/>
+  <text x="105" y="105" class="sub">Programming Languages</text>
+  <text x="105" y="150" class="body">Python · Java · C++ · SQL</text>
 
-  <rect x="100" y="90" width="240" height="205"
-        rx="14" fill="#0A2540" stroke="#38BDF8"
-        stroke-opacity=".6"/>
+  <rect x="625" y="65" width="500" height="125" rx="15" class="card"/>
+  <text x="655" y="105" class="sub">Web Development</text>
+  <text x="655" y="150" class="body">React · JavaScript · HTML · CSS</text>
 
-  <circle cx="220" cy="180" r="65" fill="url(#glow)"/>
+  <rect x="75" y="215" width="500" height="125" rx="15" class="card"/>
+  <text x="105" y="255" class="sub">Data Science &amp; AI</text>
+  <text x="105" y="300" class="body">NumPy · Pandas · Matplotlib · ML</text>
 
-  <path d="M220 250V175
-           M220 195Q155 190 160 130
-           Q210 135 220 195
-           M220 175Q230 110 285 112
-           Q280 165 220 175"
-        fill="none" stroke="#4ADE80"
-        stroke-width="7" stroke-linecap="round"/>
-
-  <path d="M220 250Q180 260 150 250
-           M220 250Q260 260 290 250"
-        stroke="#38BDF8" stroke-width="3" fill="none"/>
-
-  <rect x="380" y="95" width="170" height="28"
-        rx="14" fill="#6D28D9"/>
-
-  <text x="465" y="114" text-anchor="middle"
-        fill="white" font-size="13" font-weight="bold">
-    FEATURED PROJECT
-  </text>
-
-  <text x="380" y="165" class="white"
-        font-size="34" font-weight="bold">AgnoVis AI</text>
-
-  <text x="380" y="200" class="body">
-    AI-powered crop disease and pest detection.
-  </text>
-  <text x="380" y="230" class="body">
-    A Smart India Hackathon 2026 project.
-  </text>
-  <text x="380" y="270" class="small">
-    My contribution: React frontend development.
-  </text>
-  <text x="380" y="300" fill="#7DD3FC" font-size="15">
-    React · JavaScript · Frontend Development
-  </text>
-
-  <text x="900" y="265" fill="#94A3B8"
-        font-size="14" font-family="Arial">
-    SOURCE &amp; DEMO IN README ↓
-  </text>
+  <rect x="625" y="215" width="500" height="125" rx="15" class="card"/>
+  <text x="655" y="255" class="sub">Tools &amp; Platforms</text>
+  <text x="655" y="300" class="body">Git · GitHub · Docker · Google Colab</text>
 </g>
 
 <path d="M75 1500H1125" stroke="#334E80"/>
 
-<!-- SKILLS -->
-<g transform="translate(0 1560)">
-  <text x="75" y="0" class="heading">04 / TECHNICAL SKILLS</text>
-  <text x="75" y="35" class="small">
-    Technologies and tools I work with.
-  </text>
-
-  <rect x="75" y="65" width="500" height="125"
-        rx="15" class="card"/>
-  <text x="105" y="105" class="sub">Programming Languages</text>
-  <text x="105" y="150" class="body">
-    Python · Java · C++ · SQL
-  </text>
-
-  <rect x="625" y="65" width="500" height="125"
-        rx="15" class="card"/>
-  <text x="655" y="105" class="sub">Web Development</text>
-  <text x="655" y="150" class="body">
-    React · JavaScript · HTML · CSS
-  </text>
-
-  <rect x="75" y="215" width="500" height="125"
-        rx="15" class="card"/>
-  <text x="105" y="255" class="sub">Data Science &amp; AI</text>
-  <text x="105" y="300" class="body">
-    NumPy · Pandas · Matplotlib · ML
-  </text>
-
-  <rect x="625" y="215" width="500" height="125"
-        rx="15" class="card"/>
-  <text x="655" y="255" class="sub">Tools &amp; Platforms</text>
-  <text x="655" y="300" class="body">
-    Git · GitHub · Docker · Google Colab
-  </text>
-</g>
-
-<path d="M75 1940H1125" stroke="#334E80"/>
-
 <!-- EDUCATION -->
-<g transform="translate(0 1990)">
-  <text x="75" y="0" class="heading">
-    05 / EDUCATION &amp; ACHIEVEMENTS
-  </text>
+<g transform="translate(0 1550)">
+  <text x="75" y="0" class="heading">04 / EDUCATION &amp; ACHIEVEMENTS</text>
 
-  <rect x="75" y="35" width="500" height="145"
-        rx="15" class="card"/>
-  <text x="110" y="85" class="white"
-        font-size="36" font-weight="bold">9.77 / 10</text>
-  <text x="110" y="120" class="small">
-    Diploma CGPA · Computer Science
-  </text>
-  <text x="110" y="150" class="small">
-    Government Polytechnic, Nizamabad
-  </text>
+  <rect x="75" y="35" width="500" height="145" rx="15" class="card"/>
+  <text x="110" y="85" class="white" font-size="36" font-weight="bold">9.77 / 10</text>
+  <text x="110" y="120" class="small">Diploma CGPA · Computer Science</text>
+  <text x="110" y="150" class="small">Government Polytechnic, Nizamabad</text>
 
-  <rect x="625" y="35" width="500" height="145"
-        rx="15" class="card"/>
-  <text x="660" y="85" class="white"
-        font-size="36" font-weight="bold">104</text>
-  <text x="660" y="120" class="small">
-    TS ECET Branch Rank
-  </text>
-  <text x="660" y="150" class="small">
-    Computer Science &amp; Engineering
-  </text>
+  <rect x="625" y="35" width="500" height="145" rx="15" class="card"/>
+  <text x="660" y="85" class="white" font-size="36" font-weight="bold">104</text>
+  <text x="660" y="120" class="small">TS ECET Branch Rank</text>
+  <text x="660" y="150" class="small">Computer Science &amp; Engineering</text>
 
   <text x="75" y="230" class="sub">Current Education</text>
-  <text x="75" y="267" class="body">
-    B.Tech — VNR VJIET, Hyderabad
-  </text>
-  <text x="75" y="297" class="small">
-    Expected graduation: 2029
-  </text>
+  <text x="75" y="267" class="body">B.Tech — VNR VJIET, Hyderabad</text>
+  <text x="75" y="297" class="small">Expected graduation: 2029</text>
 </g>
 
-<!-- GITHUB ACTIVITY -->
-<g transform="translate(0 2320)">
-  <text x="75" y="0" class="heading">06 / GITHUB ACTIVITY</text>
-  <text x="75" y="38" class="body">
-    Explore my repositories, projects and contributions.
-  </text>
-
-  <text x="75" y="105" fill="#7DD3FC"
-        font-size="15" font-family="Arial" letter-spacing="1">
-    FIND MY GITHUB PROFILE LINK IN README ↓
-  </text>
-</g>
-
-<!-- CONTACT -->
-<g transform="translate(0 2490)">
-  <text x="75" y="0" class="heading">07 / LET'S CONNECT</text>
-  <text x="75" y="40" class="body">
-    Always open to learning, building and collaborating.
-  </text>
-
-  <text x="75" y="110" fill="#7DD3FC"
-        font-size="16" font-family="Arial" letter-spacing="2">
-    PROFILE · PROJECTS · CONTACT LINKS IN README ↓
-  </text>
-
-  <text x="600" y="190" text-anchor="middle"
-        fill="#A5B4FC" font-size="16" letter-spacing="3">
-    DESIGNED WITH PURPOSE · BUILT WITH CURIOSITY
-  </text>
-</g>
+<text x="600" y="1900" text-anchor="middle"
+      fill="#A5B4FC" font-size="16" letter-spacing="3">
+  DESIGNED WITH PURPOSE · BUILT WITH CURIOSITY
+</text>
 
 </svg>
